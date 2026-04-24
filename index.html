@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wallet Banking UI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>💳 My Wallet</h1>
+      <p>Simple Banking Simulator</p>
+    </header>
+
+    <section class="card balance-card">
+      <div>
+        <h2>Current Balance</h2>
+        <p class="balance" id="balance">₹0</p>
+      </div>
+      <div class="badge" id="statusBadge">Ready</div>
+    </section>
+
+    <section class="card">
+      <h3>Quick Add Money</h3>
+      <div class="btn-row">
+        <button class="btn add" data-amount="1000">+ ₹1000</button>
+        <button class="btn add" data-amount="500">+ ₹500</button>
+        <button class="btn add" data-amount="2000">+ ₹2000</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Withdraw Money</h3>
+      <form id="withdrawForm" class="form">
+        <div class="input-wrap">
+          <span class="rupee">₹</span>
+          <input
+            type="number"
+            id="withdrawAmount"
+            placeholder="Enter amount to withdraw"
+            min="1"
+            inputmode="numeric"
+            required
+          />
+        </div>
+        <button type="submit" class="btn withdraw">Withdraw</button>
+      </form>
+      <p class="hint">You can withdraw only if you have sufficient balance.</p>
+    </section>
+
+    <section class="card">
+      <div class="top-row">
+        <h3>Transaction History</h3>
+        <button class="btn ghost" id="clearHistory">Clear</button>
+      </div>
+      <ul class="history" id="history"></ul>
+      <p class="empty" id="emptyMsg">No transactions yet.</p>
+    </section>
+
+    <footer class="footer">
+      <small>Built with HTML • CSS • JS</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
